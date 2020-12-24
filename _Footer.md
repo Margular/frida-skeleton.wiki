@@ -1,0 +1,1 @@
+![logo](https://raw.githubusercontent.com/wiki/Margular/frida-skeleton/images/logo.gif)
